@@ -30,7 +30,7 @@ const SITE = {
   /* ---------------- HOME ---------------- */
   hero: {
     kicker: "",
-    title: "3^M: Multiphase / Numerics / Multiscale",
+    title: "Multiphase / Numerics / Multiscale",
     keywords: [],
     video: "",
     poster: "",
