@@ -13,8 +13,8 @@
    ===================================================================== */
 
 const SITE = {
-  name: "Nishant",
-  fullName: "Nishant Bhorkar",
+  name: "Nishant Vinod Bhorkar",
+  fullName: "Nishant Vinod Bhorkar",
   role: "M.Tech. (Research) Student, Mechanical Engineering",
   affiliation: "Indian Institute of Science, Bengaluru, India",
   cv: "",                                // "" hides every CV button until a public CV is added

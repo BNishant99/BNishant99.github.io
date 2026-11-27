@@ -1,4 +1,4 @@
-# Nishant — Research Portfolio
+# Nishant Vinod Bhorkar — Research Portfolio
 
 A static website (plain HTML/CSS/JS, no build step) based on the portfolio design mockup.
 Open `index.html` in a browser to view it locally.
