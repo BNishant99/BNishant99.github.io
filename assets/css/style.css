@@ -333,3 +333,4 @@ p { margin: 0 0 1em; }
 @media (prefers-reduced-motion: reduce) {
   *, *::before, *::after { transition: none !important; scroll-behavior: auto !important; }
 }
+.hero h1 sup{font-size:.55em;line-height:0;vertical-align:super}

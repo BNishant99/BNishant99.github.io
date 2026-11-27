@@ -195,7 +195,7 @@
     <section class="wrap hero">
       <div class="hero-text">
         ${h.kicker ? `<p class="kicker">${esc(h.kicker)}</p>` : ""}
-        <h1>${esc(h.title)}</h1>
+        <h1>${esc(h.title).replace(/\^(\w)/g, "<sup>$1</sup>")}</h1>
         ${(h.keywords || []).length ? `<p class="keywords">${h.keywords.map(esc).join('<span class="sep">|</span>')}</p>` : ""}
         <p class="intro">${esc(S.intro)}</p>
         <div class="btn-row">
